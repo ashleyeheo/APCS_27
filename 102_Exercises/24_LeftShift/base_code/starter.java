@@ -31,11 +31,22 @@ class starter {
 	}
 
 	public static void printArray(String[] arr){
+		int numarr = arr.length;
+		int counter = 0;
+		while(counter < arr.length){
+			System.out.print(arr[counter] + ", ");
+			counter++;
+		}
 
 	}
 
 	public static void leftShift(String [] arr){
-
+		int numarr2 = arr.length - 1;
+		int counter2 = 1;
+		indexzero = arr[0];
+		while(counter2 < numarr2){
+			
+		}
 	}
 
 	public static void leftShift(String [] arr, int num){
