@@ -31,7 +31,7 @@ class starter {
 			String choice = sc.nextLine();
 			System.out.println();
 
-			// Your code goes here.
+
 
 			System.out.println("----------");
 		}
