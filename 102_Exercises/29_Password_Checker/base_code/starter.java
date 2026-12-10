@@ -28,8 +28,18 @@ class starter {
         }  
 
 		/* ----------------------------------------------------------------------------------------- */
-		// Start here, use the array passwords
-
+		int counter = 0;
+        for(int j = 0; j < passwords.length; j++){
+            if(passwords[j].length() >= 8){
+                counter++;
+            }
+        }
+    System.out.println("there are " + counter + " of strength one"); 
+    
+    	int countertwo = 0;
+        for(int k = 0; k < k.length; k++;){
+            if(passwords.contains("!")||("@")||("#")||("$")||("%")||("^")||("&")||("*"))
+        }
 		
 	}
 }
